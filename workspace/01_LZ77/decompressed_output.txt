@@ -1,0 +1,3 @@
+--- Decompression Result ---
+Decompressed text: ABABABABBA
+Decompressed text size: 10 bytes

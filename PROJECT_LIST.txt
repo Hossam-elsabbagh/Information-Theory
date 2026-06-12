@@ -1,0 +1,9 @@
+INFORMATION THEORY - MERGED PROJECT LIST
+
+1- LZ77
+2- LZ78
+3- Standard Huffman Coding
+4- Arithmetic Coding
+5- Adaptive Huffman Coding
+6- 2-D Feed-Backward Predictive Coding (DPCM)
+7- Vector Quantization for Image Compression

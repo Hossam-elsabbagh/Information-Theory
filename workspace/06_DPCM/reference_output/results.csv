@@ -1,0 +1,10 @@
+Predictor,Levels,OriginalBits,EncodedBits,CompressionRatio,MSE,ReconstructedImage
+order1,8,402600,151063,2.6651,325.7380,reconstructed_order1_L8.png
+order1,16,402600,201388,1.9991,80.4720,reconstructed_order1_L16.png
+order1,32,402600,251713,1.5994,19.6029,reconstructed_order1_L32.png
+order2,8,402600,151063,2.6651,322.2607,reconstructed_order2_L8.png
+order2,16,402600,201388,1.9991,80.9520,reconstructed_order2_L16.png
+order2,32,402600,251713,1.5994,19.9375,reconstructed_order2_L32.png
+adaptive,8,402600,151063,2.6651,328.0135,reconstructed_adaptive_L8.png
+adaptive,16,402600,201388,1.9991,81.3633,reconstructed_adaptive_L16.png
+adaptive,32,402600,251713,1.5994,19.7565,reconstructed_adaptive_L32.png
