@@ -1,4 +1,4 @@
-# Information Theory – All Projects in One Java Suite
+# Information Theory 
 
 This repository merges all supplied **DSAI 325 – Introduction to Information Theory** assignments and projects into one organized Java application. The original algorithms, sample data, reports, and reference outputs are preserved, while a new main menu gives one entry point for every project.
 
